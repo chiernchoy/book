@@ -1,0 +1,8 @@
+com\example\demo\DemoApplication.class
+com\example\demo\domain\BookEntity.class
+com\example\demo\dto\BookRequest.class
+com\example\demo\repository\BookRepository.class
+com\example\demo\service\BookService.class
+com\example\demo\controller\BookController.class
+com\example\demo\dto\BookResponse.class
+com\example\demo\dto\PageResponse.class
